@@ -1,0 +1,16 @@
+# Gradle & build outputs
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Signing & secrets
+*.jks
+*.keystore
+
+# APK binaries (uploaded via GitHub Releases)
+*.apk
+*.aab

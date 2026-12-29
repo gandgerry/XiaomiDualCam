@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">DualCam 15T</string>
+    <string name="permission_title">Camera &amp; Microphone Access</string>
+    <string name="permission_body">DualCam 15T needs camera access to stream the rear and front sensors simultaneously, and microphone access to record reaction video audio.</string>
+    <string name="permission_grant">Allow Access</string>
+    <string name="permission_open_settings">Open Settings</string>
+    <string name="front_landscape_lock">16:9 Lock</string>
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="mode_dual">DUAL</string>
+    <string name="layout_pip">PiP</string>
+    <string name="layout_split">Split</string>
+</resources>
